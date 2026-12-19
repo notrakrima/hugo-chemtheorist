@@ -11,7 +11,7 @@ draft = false
 -->
 ---
 
-**<a href="" download>245</a>**\. E. Semidalas, A. Karton. The NCONF862 Database of CCSD(T)/CBS Conformational Energies of Saturated N4H6–N7H9 Azanes. *Journal of Computational Chemistry*, in press (2026). <a href="https://doi.org/10.1002/jcc.70605" target="_blank" rel="noopener noreferrer">https://doi.org/10.1002/jcc.70605</a>
+**<a href="" download>245</a>**\. E. Semidalas, A. Karton. The NCONF862 Database of CCSD(T)/CBS Conformational Energies of Saturated N4H6–N7H9 Azanes. *Journal of Computational Chemistry*, 48, e70605 (2027). <a href="https://doi.org/10.1002/jcc.70605" target="_blank" rel="noopener noreferrer">https://doi.org/10.1002/jcc.70605</a>
 
 **<a href="" download>244</a>**\. M. Joshi, R. Joshi, A. Karton. Electronic Origins of Gas-Selective Adsorption in Rim-Functionalized Porous Nanographenes. *Physical Chemistry Chemical Physics*, 28, 28223–28228 (2026). <a href="https://doi.org/10.1039/D6CP03636H" target="_blank" rel="noopener noreferrer">https://doi.org/10.1039/D6CP03636H</a>
 
@@ -179,7 +179,7 @@ draft = false
 
 **<a href="https://drive.google.com/uc?export=download&id=1B0aBJO0g900_c7ggyBfKtYA2G-K1z8Cc" download>162</a>**\. S. Kozuch, T. Schleif, A. Karton. Quantum Mechanical Tunnelling: the Missing Term to Achieve sub-kJ mol<sup>-1</sup> Barrier Heights. *Physical Chemistry Chemical Physics*, 23, 10888–10898 (2021). <a href="https://doi.org/10.1039/D1CP01275D" target="_blank" rel="noopener noreferrer">https://doi.org/10.1039/D1CP01275D</a>
 
-**<a href="https://drive.google.com/uc?export=download&id=1o80RjHLH4qhd6qMxz4ZZrNkK7Nur0Mvh" download>161</a>**\. A. Baroudi, A. Karton. Mechanistic insights into the autocatalyzed rearrangement of 2-bromooxazolines to 2-bromoisocyanates by means of high-level quantum chemical methods. *Journal of Physical Organic Chemistry*, e4214 (2021). <a href="https://doi.org/10.1002/poc.4214" target="_blank" rel="noopener noreferrer">https://doi.org/10.1002/poc.4214</a>
+**<a href="https://drive.google.com/uc?export=download&id=1o80RjHLH4qhd6qMxz4ZZrNkK7Nur0Mvh" download>161</a>**\. A. Baroudi, A. Karton. Mechanistic insights into the autocatalyzed rearrangement of 2-bromooxazolines to 2-bromoisocyanates by means of high-level quantum chemical methods. *Journal of Physical Organic Chemistry*, 34, e4214 (2021). <a href="https://doi.org/10.1002/poc.4214" target="_blank" rel="noopener noreferrer">https://doi.org/10.1002/poc.4214</a>
 
 **<a href="https://drive.google.com/uc?export=download&id=1mf6HnqTbBL4alxZA-BdqTUl-y_yb2teu" download>160</a>**\. Z. Liu, T. Hussain, A. Karton, S. Er. Empowering hydrogen storage properties of haeckelite monolayers via metal atom functionalization. *Applied Surface Science*, 556, 149709 (2021). <a href="https://doi.org/10.1016/j.apsusc.2021.149709" target="_blank" rel="noopener noreferrer">https://doi.org/10.1016/j.apsusc.2021.149709</a>
 
