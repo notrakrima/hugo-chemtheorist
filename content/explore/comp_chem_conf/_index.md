@@ -11,7 +11,6 @@ draft: false
 
 *   [MM2025, RMIT University, Melbourne, Australia, December 8-10]()
 *   [Pacifichem 2025, Honolulu, USA, Dec 15–20.](https://pacifichem.org/)
---> 
 
 ### 2026
 
@@ -21,7 +20,11 @@ draft: false
 *   [6th International Conference on Emerging Advanced Nanomaterials (ICEAN), Newcastle Exhibition and Convention Centre, Newcastle, Australia, Nov 16 -- 20](https://www.icean2026.com/)
 *   [International Symposium on Advanced Materials and Sustainable Technology (AM&ST26), Noosa Heads, Sunshine Coast, Australia, Dec 9 -- 11](https://www.amst26.dailyeliteevents.com.au/)
 
+--> 
+
 ### 2027
+
+*   [Young Scientists Symposium, Emerging Functional Materials and Applications](https://www.yssefma.com/), The University of Queensland, Brisbane, Australia, Feb 10 -- 12.
 
 *   [1st RACI Conference on Robotics, Automation and Machine Learning in Chemistry (DigiChem'27)](https://digichem27.au/), Melbourne, Australia, Feb 22 -- 23.
 
