@@ -30,6 +30,8 @@ draft: false
 
 *   [12th conference for the International Society for Theoretical Chemical Physics (ISTCP), Corrientes, Argentina, Aug 29 -- Sep 3](https://coulson.chem.elte.hu/istcp/congresses.html)
 
+*   [International Conference on Nanoscience and Nanotechnology and IUMRS International Conference on Advanced Materials (ICONN-ICAM27)](https://www.iconnference.com/), Melbourne, Australia, Nov 8 -- 11.
+
 *   [12th conference of the Asia Pacific Association of Theoretical and Computational Chemistry (APCTCC-12)](https://www.apatcc12.com/), Thailand Nov 11 -- 14.
 
 ### 2028
