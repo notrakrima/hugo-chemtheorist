@@ -36,5 +36,5 @@ draft: false
 
 ### 2028
 
-*   [14th Triennial Congress of the World Association of Theoretical and Computational Chemists (WATOC), Merida, Mexico, Organized by Profs. Gabriel Merino and Annia Galano]()
+*   [14th Triennial Congress of the World Association of Theoretical and Computational Chemists (WATOC-2028)](https://watoc2028.org/), Mérida, Mexico Jan 9 -- 14.
 
